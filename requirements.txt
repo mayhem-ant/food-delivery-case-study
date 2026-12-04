@@ -1,0 +1,7 @@
+# Direct notebook dependencies used with Python 3.13.
+pandas==2.3.3
+numpy==2.3.5
+matplotlib==3.10.6
+notebook==7.4.5
+nbconvert==7.16.6
+ipykernel==6.31.0
